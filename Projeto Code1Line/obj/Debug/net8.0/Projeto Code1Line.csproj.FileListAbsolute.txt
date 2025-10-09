@@ -174,3 +174,4 @@ C:\Users\55747955829\Desktop\Code1Line\Projeto Code1Line\Projeto Code1Line\obj\D
 C:\Users\55747955829\Desktop\Code1Line\Projeto Code1Line\Projeto Code1Line\obj\Debug\net8.0\Projeto Code1Line.pdb
 C:\Users\55747955829\Desktop\Code1Line\Projeto Code1Line\Projeto Code1Line\obj\Debug\net8.0\Projeto Code1Line.genruntimeconfig.cache
 C:\Users\55747955829\Desktop\Code1Line\Projeto Code1Line\Projeto Code1Line\obj\Debug\net8.0\ref\Projeto Code1Line.dll
+C:\Users\55747955829\Desktop\Code1Line\Projeto Code1Line\Projeto Code1Line\obj\Debug\net8.0\Projeto Code1Line.sourcelink.json

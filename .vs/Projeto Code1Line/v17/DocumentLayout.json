@@ -7,6 +7,10 @@
       "RelativeMoniker": "D:0:0:{B5B78DCF-492B-4A6A-B333-05A423A1F7DA}|Projeto Code1Line\\Projeto Code1Line.csproj|solutionrelative:projeto code1line\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
+      "AbsoluteMoniker": "D:0:0:{B5B78DCF-492B-4A6A-B333-05A423A1F7DA}|Projeto Code1Line\\Projeto Code1Line.csproj|c:\\users\\55747955829\\desktop\\code1line\\projeto code1line\\projeto code1line\\domain\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B5B78DCF-492B-4A6A-B333-05A423A1F7DA}|Projeto Code1Line\\Projeto Code1Line.csproj|solutionrelative:projeto code1line\\domain\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B5B78DCF-492B-4A6A-B333-05A423A1F7DA}|Projeto Code1Line\\Projeto Code1Line.csproj|c:\\users\\55747955829\\desktop\\code1line\\projeto code1line\\projeto code1line\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B5B78DCF-492B-4A6A-B333-05A423A1F7DA}|Projeto Code1Line\\Projeto Code1Line.csproj|solutionrelative:projeto code1line\\controllers\\usuariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -62,7 +66,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 5,
           "Children": [
             {
               "$type": "Bookmark",
@@ -70,7 +74,20 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 1,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Domain\\Funcionario.cs",
+              "RelativeDocumentMoniker": "Projeto Code1Line\\Domain\\Funcionario.cs",
+              "ToolTip": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Domain\\Funcionario.cs",
+              "RelativeToolTip": "Projeto Code1Line\\Domain\\Funcionario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T19:17:32.464Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "IUsuarioRepository.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Interfaces\\IUsuarioRepository.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Interfaces\\IUsuarioRepository.cs",
@@ -78,11 +95,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Interfaces\\IUsuarioRepository.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T16:29:07.448Z"
+              "WhenOpened": "2025-10-07T16:29:07.448Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 6,
               "Title": "UsuarioRepository.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Repositories\\UsuarioRepository.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Repositories\\UsuarioRepository.cs",
@@ -90,11 +108,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Repositories\\UsuarioRepository.cs",
               "ViewState": "AgIAABcAAAAAAAAAAAAnwBcAAAA8AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T16:28:51.135Z"
+              "WhenOpened": "2025-10-07T16:28:51.135Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 5,
               "Title": "Usuario.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Domain\\Usuario.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Domain\\Usuario.cs",
@@ -102,7 +121,8 @@
               "RelativeToolTip": "Projeto Code1Line\\Domain\\Usuario.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAA+wA4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T13:50:28.412Z"
+              "WhenOpened": "2025-10-07T13:50:28.412Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -112,26 +132,27 @@
               "RelativeDocumentMoniker": "Projeto Code1Line\\Context\\AppDbContext.cs",
               "ToolTip": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Context\\AppDbContext.cs",
               "RelativeToolTip": "Projeto Code1Line\\Context\\AppDbContext.cs",
-              "ViewState": "AgIAABcAAAAAAAAAAAAtwBsAAAAeAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAAAAAAAAAAA+wBUAAAApAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-07T14:02:22.111Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 8,
               "Title": "AuthController.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Controllers\\AuthController.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Controllers\\AuthController.cs",
               "ToolTip": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Controllers\\AuthController.cs",
               "RelativeToolTip": "Projeto Code1Line\\Controllers\\AuthController.cs",
-              "ViewState": "AgIAAAgAAAAAAAAAAAA4wBcAAABPAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBDwBcAAABPAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T16:49:26.038Z"
+              "WhenOpened": "2025-10-07T16:49:26.038Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 4,
               "Title": "DepartamentoController.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Controllers\\DepartamentoController.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Controllers\\DepartamentoController.cs",
@@ -139,11 +160,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Controllers\\DepartamentoController.cs",
               "ViewState": "AgIAABUAAAAAAAAAAAA+wB4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T13:51:16.87Z"
+              "WhenOpened": "2025-10-07T13:51:16.87Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "DashboardService.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Services\\DashboardService.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Services\\DashboardService.cs",
@@ -151,11 +173,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Services\\DashboardService.cs",
               "ViewState": "AgIAABAAAAAAAAAAAIA2wB8AAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T13:42:23.71Z"
+              "WhenOpened": "2025-10-07T13:42:23.71Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 9,
               "Title": "AuthService.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Services\\AuthService.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Services\\AuthService.cs",
@@ -163,11 +186,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Services\\AuthService.cs",
               "ViewState": "AgIAACAAAAAAAAAAAIA8wDoAAAAyAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T13:40:09.45Z"
+              "WhenOpened": "2025-10-07T13:40:09.45Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 2,
               "Title": "UsuarioController.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Controllers\\UsuarioController.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Controllers\\UsuarioController.cs",
@@ -175,11 +199,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Controllers\\UsuarioController.cs",
               "ViewState": "AgIAACgAAAAAAAAAAAAewCsAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T16:22:35.601Z"
+              "WhenOpened": "2025-10-07T16:22:35.601Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
+              "DocumentIndex": 11,
               "Title": "appsettings.json",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\appsettings.json",
               "RelativeDocumentMoniker": "Projeto Code1Line\\appsettings.json",
@@ -187,23 +212,25 @@
               "RelativeToolTip": "Projeto Code1Line\\appsettings.json",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-10-07T13:58:23.312Z"
+              "WhenOpened": "2025-10-07T13:58:23.312Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 10,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Program.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Program.cs",
-              "ToolTip": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Program.cs",
-              "RelativeToolTip": "Projeto Code1Line\\Program.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAA1wD0AAAAfAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Program.cs*",
+              "RelativeToolTip": "Projeto Code1Line\\Program.cs*",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wD4AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T12:37:33.423Z"
+              "WhenOpened": "2025-10-07T12:37:33.423Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 13,
               "Title": "20251007141919_V2.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Migrations\\20251007141919_V2.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Migrations\\20251007141919_V2.cs",
@@ -211,11 +238,12 @@
               "RelativeToolTip": "Projeto Code1Line\\Migrations\\20251007141919_V2.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T14:19:19.842Z"
+              "WhenOpened": "2025-10-07T14:19:19.842Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 12,
               "Title": "Monitoramento.cs",
               "DocumentMoniker": "C:\\Users\\55747955829\\Desktop\\Code1Line\\Projeto Code1Line\\Projeto Code1Line\\Domain\\Monitoramento.cs",
               "RelativeDocumentMoniker": "Projeto Code1Line\\Domain\\Monitoramento.cs",
@@ -223,7 +251,8 @@
               "RelativeToolTip": "Projeto Code1Line\\Domain\\Monitoramento.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-10-07T14:14:16.61Z"
+              "WhenOpened": "2025-10-07T14:14:16.61Z",
+              "EditorCaption": ""
             }
           ]
         }
